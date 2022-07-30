@@ -1,6 +1,4 @@
-# KoaJS Compatibility
-
-## Features
+# Features
 * app 
     * use()
     * context
@@ -16,7 +14,7 @@
             * status
             * body
 
-## Feature TODO
+# Feature TODO
 * app
     * app.context - Expose context prototype.
     * app.on - Add event support.
