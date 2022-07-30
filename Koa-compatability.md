@@ -8,6 +8,8 @@
             * url
             * method
             * originalUrl
+            * headers
+            * params
             * is()
         * response
             * headers
