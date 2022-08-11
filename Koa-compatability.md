@@ -24,7 +24,9 @@
         * state - Add state.
         * request
             * is() - Add support for patterns.
+            * path - Add path.
         * throw/assert() - Add throw HTTP error.
+        * path - Alias request path.
 
 ## Middleware TODO
 * Form Post middleware for parsing `application/x-www-form-urlencoded` & possibly `multipart/form-data`
